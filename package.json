@@ -1,0 +1,16 @@
+{
+  "name": "lomi-payment-integration-reference",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reference integration for lomi. checkout sessions, card form flow, and webhooks",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "node --watch server/index.js",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
